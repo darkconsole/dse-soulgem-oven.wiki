@@ -25,7 +25,7 @@ SGO uses a new system for attempting to assume your gender. When a character is 
 * Result: The character can produce semen and milk.
 * Note: Milk production without pregnancy is not done, they wont produce at this time.
 
-### Game tells SGO you are a male, SexLab female.
+### Game says male, SexLab female.
 * Intent: Magic Care Bear
 * Result: The character can produce semen and gems.
 * Note: Male bodies AFAIK don't have BodyMorphs so you won't get a belly bulge.
