@@ -3,6 +3,7 @@
 * Skyrim: Special Edition
 * SKSE64 2.0.7+ http://skse.silverlock.org/
 * SkyUI SE 5.2+ https://www.nexusmods.com/skyrimspecialedition/mods/12604
+* FNIS SE 7.4.5+ https://www.nexusmods.com/skyrimspecialedition/mods/3038
 * RaceMenu SE 0.2.4+ https://www.nexusmods.com/skyrimspecialedition/mods/19080
 * BodySlide 4.6.2+ https://www.nexusmods.com/skyrimspecialedition/mods/201
 * SexLab Framework SE 1.63 Beta 2+ https://www.loverslab.com/topic/91861-sexlab-framework-se-163-beta-2-april-5-2018/
@@ -19,6 +20,8 @@
 * By popular demand, SGO4 does not auto-enable after install/new-save. You must first enable it in the MCM.
 
 # Known Issues
+
+* Did you run FNIS?
 
 * The current Insertion, Birthing, Milking, and Wanking animations are still works in progress. They are good enough to work but not good enough to be awesome yet.
 
