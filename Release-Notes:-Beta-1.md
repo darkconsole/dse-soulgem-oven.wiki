@@ -13,7 +13,9 @@
 
 * https://drive.google.com/open?id=1-5vupeHbiBjedkif5wqQzGQLeI5nSrha
 
+# Discuss
 
+https://discord.gg/DMY7JQS
 
 # Important
 
@@ -36,8 +38,6 @@
 * There are many settings in SGO4, but the MCM pages to change them are Cumming Soon.
 
 * If something strange happens while you are inserting, birthing, milking, or wanking, such that it stops animating, and you are stuck in place, there is backup code in place to try and fix it after 30 seconds. If this happens to you often enough please tell me about what is happening, what you are doing, and any ideas you may have about what may be interrupting the process.
-
-
 
 # Features
 <details>
@@ -64,7 +64,6 @@
 
 </p>
 </details>
-
 
 # Changing Biological Functions / Genders
 <details>
@@ -95,7 +94,6 @@ If you want something different, you can use the `[SGO] Main Menu` > `Actor Opti
 
 </p>
 </details>
-
 
 # Changing Slider Settings
 <details>
