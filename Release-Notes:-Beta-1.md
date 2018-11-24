@@ -36,7 +36,7 @@ If you want something different, you can use the `[SGO] Main Menu` > `Actor Opti
 
 The MCM for changing slider settings is not yet done. You can change the settings by editing the JSON file `data\configs\dse-soulgem-oven\settings\Custom.json`.
 
-* If you do not yet have a `Custom.json` make a blank one and copy and paste the `Default.json`.
+* If you do not yet have a `Custom.json` make a blank one and copy and paste the `Default.json`. If you are using a manager like ModOrganizer don't forget to check `overwrite` first before making your own `Custom.json`
 
 * If you do have a `Custom.json` but it is missing the `Sliders` section, copy and paste it in from the `Default.json` file.
 
