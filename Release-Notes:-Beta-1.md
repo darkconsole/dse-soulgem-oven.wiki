@@ -73,6 +73,8 @@ If you are not using CBBE it is likely you will have to edit the sliders.
 
 * The current Insertion, Birthing, Milking, and Wanking animations are still works in progress. They are good enough to work but not good enough to be awesome yet.
 
-* Directly transferring gems from character to character without first birthing them is Cumming Soon(tm).
+* Directly transferring gems from character to character without first birthing them is Cumming Soon.
+
+* There are many settings in SGO4, but the MCM pages to change them are Cumming Soon.
 
 * If something strange happens while you are inserting, birthing, milking, or wanking, such that it stops animating, and you are stuck in place, there is backup code in place to try and fix it after 30 seconds. If this happens to you often enough please tell me about what is happening, what you are doing, and any ideas you may have about what may be interrupting the process.
