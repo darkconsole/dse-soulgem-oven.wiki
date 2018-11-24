@@ -32,4 +32,37 @@ SGO uses a new system for attempting to assume your gender. When a character is 
 
 If you want something different, you can use the `[SGO] Main Menu` > `Actor Options` to make alterations to a character's biological functions. For example if you are one of those greedy people that want gems, milk, and semen, all in one.
 
+# Changing Slider Settings
+
+The MCM for changing slider settings is not yet done. You can change the settings by editing the JSON file `data\configs\settings\Custom.json`.
+
+* If you do not yet have a `Custom.json` make a blank one and copy and paste the `Default.json`.
+
+* If you do have a `Custom.json` but it is missing the `Sliders` section, copy and paste it in from the `Default.json` file.
+
+This is what the JSON section looks like. The Gems section defines what changes as pregnancy progresses, the value represents the slider position at max pregnancy progress. The Milk section defines the sliders while milk progresses. You can add and remove as many sliders as you want. The default sliders on CBBE create a fairly average pregnancy progression with belly bulge, breast enlargement, and weight gain.
+
+If you are not using CBBE it is likely you will have to edit the sliders.
+
+```json
+	"Sliders": {
+		"Gems": [
+			{ "Name": "PregnancyBelly", "Max": 0.65 },
+			{ "Name": "ChubbyArms", "Max": 0.7 },
+			{ "Name": "ChubbyButt", "Max": 0.5 },
+			{ "Name": "ChubbyLegs", "Max": 0.6 },
+			{ "Name": "ChubbyWaist", "Max": 0.6 },
+			{ "Name": "Breasts", "Max": 0.25 },
+			{ "Name": "BreastsGravity2", "Max": 0.25 }
+		],
+		"Milk": [
+			{ "Name": "Breasts", "Max": 1.5 },
+			{ "Name": "BreastsGravity2", "Max": 1.0 },
+			{ "Name": "BreastsTopSlope", "Max": 0.5 }
+		]
+	}
+```
+
 # Known Issues
+
+Derp.
