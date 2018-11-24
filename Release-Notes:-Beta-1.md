@@ -15,7 +15,7 @@
 
 # Discuss
 
-https://discord.gg/DMY7JQS
+* https://discord.gg/DMY7JQS
 
 # Important
 
