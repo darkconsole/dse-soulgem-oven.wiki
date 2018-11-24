@@ -12,7 +12,9 @@
 
 # Important
 
-You will not see any body scaling unless you successfully build your body and outfits with BodySlide with the BodyMorphs checkbox checked. After full release I will provide detailed how-to for anyone who is new to this. Until then you should research this process on your own or just not use this beta.
+* This mod is not doing anything super crazy that will nuke your save, but this is a BETA release. Make a backup of your save so you can go back to having fun if I somehow ruin your life.
+
+* You will not see any body scaling unless you successfully build your body and outfits with BodySlide with the BodyMorphs checkbox checked. After full release I will provide detailed how-to for anyone who is new to this. Until then you should research this process on your own or just not use this beta.
 
 
 
