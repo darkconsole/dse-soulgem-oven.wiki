@@ -16,7 +16,7 @@
 
 * You will not see any body scaling unless you successfully build your body and outfits with BodySlide with the BodyMorphs checkbox checked. After full release I will provide detailed how-to for anyone who is new to this. Until then you should research this process on your own or just not use this beta.
 
-
+* By popular demand, SGO4 does not auto-enable after install/new-save. You must first enable it in the MCM.
 
 # Known Issues
 
