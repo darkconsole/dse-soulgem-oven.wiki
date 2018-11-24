@@ -19,6 +19,8 @@
 
 * By popular demand, SGO4 does not auto-enable after install/new-save. You must first enable it in the MCM.
 
+* Run FNIS after installation.
+
 # Known Issues
 
 * Did you run FNIS?
