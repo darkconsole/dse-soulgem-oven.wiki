@@ -11,10 +11,10 @@
 
 
 # Changing Biological Functions / Genders
-
 <details>
-<summary>View</summary>
+<summary>CLICK TO VIEW DETAILS</summary>
 <p>
+
 SGO uses a new system for attempting to assume your gender. When a character is first encountered it is inspected and we make some choices automatically to try and fit with how most of the people have communicated they are playing. This is a list of the choices it may make.
 
 ### Game says male, SexLab does not argue.
@@ -36,11 +36,15 @@ SGO uses a new system for attempting to assume your gender. When a character is 
 * Note: Male bodies AFAIK don't have BodyMorphs so you won't get a belly bulge.
 
 If you want something different, you can use the `[SGO] Main Menu` > `Actor Options` to make alterations to a character's biological functions. For example if you are one of those greedy people that want gems, milk, and semen, all in one.
+
 </p>
 </details>
 
 
 # Changing Slider Settings
+<details>
+<summary>CLICK TO VIEW DETAILS</summary>
+<p>
 
 The MCM for changing slider settings is not yet done. You can change the settings by editing the JSON file `data\configs\dse-soulgem-oven\settings\Custom.json`.
 
@@ -70,7 +74,8 @@ If you are not using CBBE it is likely you will have to edit the sliders.
 		]
 	}
 ```
-
+</p>
+</details>
 
 
 # Known Issues
