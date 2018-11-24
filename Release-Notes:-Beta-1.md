@@ -34,7 +34,7 @@ If you want something different, you can use the `[SGO] Main Menu` > `Actor Opti
 
 # Changing Slider Settings
 
-The MCM for changing slider settings is not yet done. You can change the settings by editing the JSON file `data\configs\settings\Custom.json`.
+The MCM for changing slider settings is not yet done. You can change the settings by editing the JSON file `data\configs\dse-soulgem-oven\settings\Custom.json`.
 
 * If you do not yet have a `Custom.json` make a blank one and copy and paste the `Default.json`.
 
