@@ -21,6 +21,34 @@
 * If something strange happens while you are inserting, birthing, milking, or wanking, such that it stops animating, and you are stuck in place, there is backup code in place to try and fix it after 30 seconds. If this happens to you often enough please tell me about what is happening, what you are doing, and any ideas you may have about what may be interrupting the process.
 
 
+
+# Features
+<details>
+<summary>CLICK TO VIEW DETAILS</summary>
+<p>
+
+* Insert found soulgems to incubate them into stronger versions and charge them.
+
+* Chance to become pregnant with Soulgem from SexLab encounters.
+
+* Semen can be farmed from those who produce it and inserted to become pregnant.
+
+* Each race produces unique milks and semens which can be used in Alchemy. Each one has 4 unique properties which can be discovered via Alchemy with at least 1 of the properties being just slightly stronger than those found from other things in Skyrim.
+
+* Birthing gems has a chance to increase Enchanting. Milking and Wanking have a chance to increase Alchemy.
+
+* Custom UI widgets which can display the production status of the targeted actor.
+
+* Stats about how many gems and things actors have produced.
+
+* Full translation support. Detailed instructions on how to make and submit languages will be given after full release.
+
+* New races can be supported with new milks and semens without editing anything. Detailed instructions on how to add races will be given after full release.
+
+</p>
+</details>
+
+
 # Changing Biological Functions / Genders
 <details>
 <summary>CLICK TO VIEW DETAILS</summary>
