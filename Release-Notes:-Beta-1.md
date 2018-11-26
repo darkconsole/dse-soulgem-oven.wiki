@@ -39,6 +39,8 @@
 
 * If something strange happens while you are inserting, birthing, milking, or wanking, such that it stops animating, and you are stuck in place, there is backup code in place to try and fix it after 30 seconds. If this happens to you often enough please tell me about what is happening, what you are doing, and any ideas you may have about what may be interrupting the process.
 
+* Config file data has failed to load sometimes because of Skyrim's string cache fuckery and JSON being case sensitive. Fixes are in place for Beta 2.
+
 # Features
 <details>
 <summary>CLICK TO VIEW DETAILS</summary>
