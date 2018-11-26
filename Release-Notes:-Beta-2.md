@@ -27,6 +27,15 @@
 
 * Run FNIS after installation.
 
+# Changes since Beta 1
+
+* Fix for Dunmer and Breton giving the wrong milks.
+
+* Fix for MCM array out of bounds.
+
+* Fix for Gem sliders sometimes not loading if the game's string cache was laughing at our JSON.
+
+
 # Known Issues
 <details>
 <summary>CLICK TO VIEW DETAILS</summary>
