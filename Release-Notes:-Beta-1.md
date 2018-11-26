@@ -41,6 +41,8 @@
 
 * Config file data has failed to load sometimes because of Skyrim's string cache fuckery and JSON being case sensitive. This has resulted in a case where belly sliders were not read, so belly did not grow. Fixes are in place for Beta 2.
 
+* Bretons and/or Breton Vampires I cannot remember which were giving the wrong/no milk and semen. So were Dark Elves.
+
 # Features
 <details>
 <summary>CLICK TO VIEW DETAILS</summary>
