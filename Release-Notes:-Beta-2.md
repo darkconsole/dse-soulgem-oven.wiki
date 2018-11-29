@@ -11,7 +11,7 @@
 
 # Download
 
-[not yet #rekt]
+* https://drive.google.com/open?id=13iRUnacSZRJBBtowbObjwg3VGqa3Sbdn
 
 # Discuss
 
@@ -31,10 +31,15 @@
 
 * Fix for Dunmer and Breton giving the wrong milks.
 
-* Fix for MCM array out of bounds.
+* Fix for unknown races giving Algonian milk instead of the Generic flavour.
 
-* Fix for Gem sliders sometimes not loading if the game's string cache was laughing at our JSON.
+* Fix for MCM array out of bounds papyrus error.
 
+* Fix for Gem sliders sometimes not loading if the game's string cache was laughing at our JSON. Some pre-emptive changes to avoid it happening in other similar places.
+
+* Potential fix for infinite load screen. It appears to be an obscure SKSE bug with ModEvents. Not sure if fix eliminates problem or just makes it super rare.
+
+* Fix version check to allow SKSE 2.0.7 like I said it needs.
 
 # Known Issues
 <details>
