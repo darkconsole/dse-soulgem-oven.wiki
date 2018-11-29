@@ -14,6 +14,9 @@
 * https://drive.google.com/open?id=13iRUnacSZRJBBtowbObjwg3VGqa3Sbdn
 * Install and update, both a full overwrite. If you manually installed without a mod manager delete the file `configs\dse-soulgem-oven\races\000-VanillaRaces.json` because it was renamed to not have the 000.
 
+* HOTFIX: overwrite dse_sgo_QuestController_Main.pex - fixes dependency version checking for 2.0.7 versions of mods.
+* https://cdn.discordapp.com/attachments/516033166054785059/517610131446431748/dse_sgo_QuestController_Main.pex
+
 # Discuss
 
 * https://discord.gg/DMY7JQS
