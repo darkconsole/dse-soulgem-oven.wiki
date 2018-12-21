@@ -47,6 +47,24 @@
 
 * The more mature gems an actor has the more health and magicka they have.
 
+# Changes since Beta 1
+<details>
+<summary>CLICK TO VIEW DETAILS</summary>
+<p>
+* Fix for Dunmer and Breton giving the wrong milks.
+
+* Fix for unknown races giving Algonian milk instead of the Generic flavour.
+
+* Fix for MCM array out of bounds papyrus error.
+
+* Fix for Gem sliders sometimes not loading if the game's string cache was laughing at our JSON. Some pre-emptive changes to avoid it happening in other similar places.
+
+* Potential fix for infinite load screen. It appears to be an obscure SKSE bug with ModEvents. Not sure if fix eliminates problem or just makes it super rare.
+
+* Fix version check to allow SKSE 2.0.7 like I said it needs.
+</p>
+</details>
+
 # Known Issues
 <details>
 <summary>CLICK TO VIEW DETAILS</summary>
@@ -63,8 +81,6 @@
 * If something strange happens while you are inserting, birthing, milking, or wanking, such that it stops animating, and you are stuck in place, there is backup code in place to try and fix it after 30 seconds. If this happens to you often enough please tell me about what is happening, what you are doing, and any ideas you may have about what may be interrupting the process.
 </p>
 </details>
-
-
 
 # Features
 <details>
