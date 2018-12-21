@@ -51,6 +51,7 @@
 <details>
 <summary>CLICK TO VIEW DETAILS</summary>
 <p>
+
 * Fix for Dunmer and Breton giving the wrong milks.
 
 * Fix for unknown races giving Algonian milk instead of the Generic flavour.
