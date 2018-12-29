@@ -39,9 +39,7 @@
 
 * Fixed version checks for SKSE 2.0.7 based mods. Again.
 
-* Version checks should pass if you did what I think is dumb and make things like RaceMenu an ESL.
-
-* Support for actors who cannot get pregnant to produce milk.
+* Support for actors who cannot get pregnant to produce milk. Mah Milky Boiz.
 
 * Equippable Milker craftable at a forge. Make actors produce milk 10% faster.
 
