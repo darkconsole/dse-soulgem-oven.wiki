@@ -12,7 +12,7 @@
 # Download
 
 * [NOT YET]
-* UPDATE: Full overwrite. Run Bodyslide after or the milker wont work.
+* UPDATE FROM ANY: Full overwrite. RUN BODYSLIDE AFTER or the milker wont work.
 * UPDATE FROM BETA 1: If you manually installed without a mod manager delete the file `configs\dse-soulgem-oven\races\000-VanillaRaces.json` because it was renamed to not have the 000.
 
 # Discuss
@@ -29,9 +29,13 @@
 
 * Run FNIS after installation.
 
+* Run BodySlide after installation if you intend to use the Milker.
+
 # Changes since Beta 2
 
-* Removed some extra ModEvents to avoid some crashes.
+* Removed some extra ModEvents to avoid some ctd/ils. I really need to get someone from SKSE to look at this oddity I found.
+
+* A lot more options available via MCM now.
 
 * Fixed version checks for SKSE 2.0.7 based mods. Again.
 
@@ -46,6 +50,10 @@
 * The more milk an actor has (e.g. bigger the boobs) the more persuasion they have.
 
 * The more mature gems an actor has the more health and magicka they have.
+
+* SexLab orgasms will now consume some of the male's semen, and pregnancy can only occur if they still had any left.
+
+* Fix for players who ESL too many things. Seriously Wyre Bash people, stop ESL'ing every fucking thing. But if you insist on continuing to be dumb the version checks should pass now. [Things you should not ESL: literally anything thats not a stupid armor or stupid weapon. Stop ESL'ing RaceMenu. Stop ESL'ing SkyUI. Omfg. Just fucking stop. Look. I don't want to be like, overly insulting, I'm sure you may have just been following the prompts in WB. BUT SERIOUSLY. [The current trend in modding that has been for a while is the concept of Soft Linking, e.g. instead of binding forms via CK to properties we check if the forms exist and then read them out and keep a pointer around. If the mod doesn't exist we fail gracefully. ESLing things break this shit, and bunch of other things, guys.]]
 
 # Changes since Beta 1
 <details>
