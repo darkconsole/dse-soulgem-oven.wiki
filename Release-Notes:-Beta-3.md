@@ -51,7 +51,7 @@
 
 * SexLab orgasms will now consume some of the male's semen, and pregnancy can only occur if they still had any left.
 
-* Fix for players who ESL too many things. Seriously Wyre Bash people, stop ESL'ing every fucking thing. But if you insist on continuing to be dumb the version checks should pass now. [Things you should not ESL: literally anything thats not a stupid armor or stupid weapon. Stop ESL'ing RaceMenu. Stop ESL'ing SkyUI. Omfg. Just fucking stop. Look. I don't want to be like, overly insulting, I'm sure you may have just been following the prompts in WB. BUT SERIOUSLY. [The current trend in modding that has been for a while is the concept of Soft Linking, e.g. instead of binding forms via CK to properties we check if the forms exist and then read them out and keep a pointer around. If the mod doesn't exist we fail gracefully. ESLing things break this shit, and bunch of other things, guys.]]
+* Fix for players who ESL too many things. Seriously Wyre Bash people, stop ESL'ing every fucking thing. But if you insist on continuing the version checks should pass now. [Things you should not ESL: literally anything thats not a stupid armor or stupid weapon. Stop ESL'ing RaceMenu. Stop ESL'ing SkyUI. Omfg. Just fucking stop. Look. I don't want to be like, overly insulting, I'm sure you may have just been following the prompts in WB. BUT SERIOUSLY. [The current trend in modding that has been for a while is the concept of Soft Linking, e.g. instead of binding forms via CK to properties we check if the forms exist and then read them out and keep a pointer around. If the mod doesn't exist we fail gracefully. ESLing things break this shit, and bunch of other things, guys.]]
 
 # Changes since Beta 1
 <details>
