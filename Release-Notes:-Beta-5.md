@@ -33,7 +33,7 @@
 
 # Changes since Beta 4
 
-* Animations now have their events embedded directly into them rather than the FNIS hack they were using before. Should make them fire more reliable now meaning things like milking and wanking and birthing should not stall out much if at all.
+* RE-RUN FNIS! Animations now have their events embedded directly into them rather than the FNIS hack they were using before. Should make them fire more reliable now meaning things like milking and wanking and birthing should not stall out much if at all.
 
 * Male wanking animation is a little longer.
 
