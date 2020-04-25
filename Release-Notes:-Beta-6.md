@@ -61,6 +61,8 @@
 
 * Non-English games should no longer have completely broken MCM menus. It will be in English until people translate it but it won't be broken. Who knew the [guy who made MCM thought that falling back to a working language would not be worth the effort.](https://media.discordapp.net/attachments/489252620427329556/703722999836180490/unknown.png) would not be worth the effort.
 
+* Milking/birthing/wanking will now ask do you want to extract 1 of the things or all of the things.
+
 # Changes since Beta 4
 <details>
 <summary>CLICK TO VIEW DETAILS</summary>
