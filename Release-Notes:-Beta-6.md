@@ -53,7 +53,7 @@
 
 * The animation system has been redone (again) so hopefully there will be less issues with milking getting interrupted and then she stands there staring at you like a tard.
 
-* Weight gain is now passive over time. When they insert a gem they will gain wait slowly over play time instead of being instantly instant. Same when birthing. The belly will still be instant, but the chub will come and go slowly. There is an option in the MCM for saying how long it should take.
+* Weight gain is now passive over time. When they insert a gem they will gain weight slowly over play time instead of being instantly instant. Same when birthing. The belly will still be instant, but the chub will come and go slowly. There is an option in the MCM for saying how long it should take.
 
 * The default sliders in my Default.json for CBBE are [MOAR THICC](https://media.discordapp.net/attachments/484601638795870209/699184190305992745/The_Elder_Scrolls_V_Skyrim_Special_Edition_Screenshot_2020.04.13_-_04.04.44.10.png)
 
