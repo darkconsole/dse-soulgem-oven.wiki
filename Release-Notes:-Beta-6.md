@@ -11,7 +11,7 @@
 
 # Download
 
-* [UPLOADING]
+* https://drive.google.com/file/d/15foDItuJK5G2maIZwQLyqG0nKwBii6Zt/view?usp=sharing
 
 * UPDATE FROM ANY: Full overwrite. RUN BODYSLIDE AFTER or the milker wont work.
 * UPDATE FROM BETA 1: If you manually installed without a mod manager delete the file `configs\dse-soulgem-oven\races\000-VanillaRaces.json` because it was renamed to not have the 000.
