@@ -15,7 +15,7 @@
 
 * UPDATE FROM ANY: Full overwrite. RUN BODYSLIDE AFTER or the milker wont work.
 * UPDATE FROM BETA 1: If you manually installed without a mod manager delete the file `configs\dse-soulgem-oven\races\000-VanillaRaces.json` because it was renamed to not have the 000.
-* UPDATE FROM BETA 5: If your milker is crashing the game prior to now delete `SKSE\Plugins\NiOverride\TintData\Armor\dse-soulgem-oven.xml`
+* UPDATE FROM BETA 5: If your milker was crashing the game prior to now delete `SKSE\Plugins\NiOverride\TintData\Armor\dse-soulgem-oven.xml`
 
 # Discuss
 
