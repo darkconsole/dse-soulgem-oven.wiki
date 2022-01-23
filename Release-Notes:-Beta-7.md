@@ -8,6 +8,7 @@
 * BodySlide 4.6.2+ https://www.nexusmods.com/skyrimspecialedition/mods/201
 * SexLab Framework SE 1.63 Beta 2+ https://www.loverslab.com/topic/91861-sexlab-framework-se-163-beta-2-april-5-2018/
 * UI Extensions 1.2.0+ https://www.nexusmods.com/skyrimspecialedition/mods/17561
+* iWant Widgets 1.28+ https://www.nexusmods.com/skyrimspecialedition/mods/36457
 
 # Download
 
@@ -40,6 +41,8 @@
 * finished/optimized the follower fertility syncing with the player and each other.
 
 * when a character is no longer pregnant, and the preg weight has finally gone all away, after that, any milk that has been unmilked will slowly go away as well. this will allow you to eventually zero out if you milked at 1.1 bottles so there is 0.1 remaining, as well as provide a meaning to the stats for differences in produced and milked in regards to your farming efficiency. the speed this happens is a percentage of the milks-per-day they can generate, and is a setting in the mcm.
+
+* replaced scanner widget with new meters using iWant Widgets so nobody better get getting that lazy dog text.
 
 # Changes since Beta 5
 <details>
