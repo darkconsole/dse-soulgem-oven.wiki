@@ -44,6 +44,20 @@
 
 * replaced scanner widget with new meters using iWant Widgets so nobody better get getting that lazy dog text. in existing saves there will be errors at the top of the papyrus log when loading a save mentioning it cannot find the old milk/gem/semen bar things and this is fine.
 
+* weight gain should not happen faster than it would take to grow a gem. meaning if you insert max gems into them right now, they should not get instant fat. the belly should expand, but chubs will take time.
+
+* fix face expressions not getting reset after birth/milk/wank.
+
+* fix not having an erection when wank.
+
+* fresher nudity check which drives the milk influence. can now be used for other things easily too.
+
+* bones can now be scaled. added to the sliders mcm in the same way but with a different button that sets type=bone in the json.
+
+* testicles now scale based on semen production. actor must be wanked at least once first.
+
+* mcm button to nuclear option all data sgo stored.
+
 # Changes since Beta 5
 <details>
 <summary>CLICK TO VIEW DETAILS</summary>
