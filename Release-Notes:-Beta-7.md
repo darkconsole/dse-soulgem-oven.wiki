@@ -60,6 +60,10 @@
 
 * mcm button to nuclear option all data sgo stored.
 
+* on the sgo main wheel menu, "inseminate" has been removed, and "insert gems..." is now just "insert..." - works exactly the same except now it accepts both gems and bottles of semen at the same time.
+
+
+
 # Changes since Beta 5
 <details>
 <summary>CLICK TO VIEW DETAILS</summary>
