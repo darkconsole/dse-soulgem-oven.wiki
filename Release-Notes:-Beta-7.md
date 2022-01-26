@@ -56,6 +56,8 @@
 
 * testicles now scale based on semen production. actor must be wanked at least once first.
 
+* merged murphie's actormilkmax patches that return floats rather than ints
+
 * mcm button to nuclear option all data sgo stored.
 
 # Changes since Beta 5
