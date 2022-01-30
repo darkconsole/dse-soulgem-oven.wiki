@@ -12,7 +12,7 @@
 
 # Download
 
-* [ NOT YET ]
+* https://github.com/darkconsole/dse-soulgem-oven/releases/download/v4.0-beta7/dse-soulgem-oven-vbeta7.zip
 
 * UPDATE FROM ANY: Full overwrite. RUN BODYSLIDE AFTER or the milker wont work.
 * UPDATE FROM BETA 1: If you manually installed without a mod manager delete the file `configs\dse-soulgem-oven\races\000-VanillaRaces.json` because it was renamed to not have the 000.
