@@ -62,7 +62,7 @@
 
 * on the sgo main wheel menu, "inseminate" has been removed, and "insert gems..." is now just "insert..." - works exactly the same except now it accepts both gems and bottles of semen at the same time.
 
-
+* you can now transfer gems from one character to another. there is no animation yet so it just happens. you use the menu on the character that currently has the gems, and then it will show you a list of nearby npcs after a second, to deposit them into.
 
 # Changes since Beta 5
 <details>
@@ -206,8 +206,6 @@
 * Did you run FNIS?
 
 * The current Insertion, Birthing, Milking, and Wanking animations are still works in progress. They are good enough to work but not good enough to be awesome yet.
-
-* Directly transferring gems from character to character without first birthing them is Cumming Soon.
 
 * If something strange happens while you are inserting, birthing, milking, or wanking, such that it stops animating, and you are stuck in place, there is backup code in place to try and fix it after 30 seconds. If this happens to you often enough please tell me about what is happening, what you are doing, and any ideas you may have about what may be interrupting the process.
 </p>
